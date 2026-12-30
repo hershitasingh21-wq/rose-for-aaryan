@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#05020a">
+<title>A rose for Aaryan</title>
+<style>
+:root{--ink:#05020a;--paper:#f2ead8;--rose:#a81743;--pink:#ff6b91;--green:#254b3c}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--ink);color:#f8e9ed;font-family:Georgia,'Times New Roman',serif}body{overflow-x:hidden}button{font:inherit}#scene{position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:28px 16px 100px;background:radial-gradient(ellipse at 50% 40%,#1a0929 0%,#090411 48%,#030207 100%)}
+#stars,#petals{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff8e8;opacity:.5;box-shadow:0 0 7px #fff}.petal{position:absolute;top:-30px;width:10px;height:15px;border-radius:90% 10% 90% 10%;background:linear-gradient(135deg,#ff7895,#760c30);opacity:.8;animation:fall linear infinite;filter:drop-shadow(0 0 5px #9b123e)}@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(680deg)}}
+.wrap{position:relative;z-index:1;width:min(100%,520px);text-align:center}.eyebrow{font:10px/1.4 system-ui,sans-serif;letter-spacing:.38em;text-transform:uppercase;color:#b99aaa;margin:0 0 10px}.headline{font-size:clamp(27px,7vw,42px);font-weight:normal;line-height:1.16;color:#ffe0e8;text-shadow:0 0 18px #ff4d86;margin:0 0 22px}.rose-area{height:clamp(250px,55vh,390px);position:relative;display:grid;place-items:center;perspective:700px}.rose{position:relative;width:210px;height:300px;animation:sway 5s ease-in-out infinite;transform-origin:50% 90%;filter:drop-shadow(0 0 20px #4b0b28)}@keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+.stem{position:absolute;left:101px;top:94px;width:9px;height:205px;border-radius:100%;background:linear-gradient(90deg,#102d24,#397456 45%,#10281f);transform:rotate(2deg)}.leaf{position:absolute;width:67px;height:31px;background:linear-gradient(135deg,#477c5c,#102e23 75%);border:1px solid #47745a;box-shadow:inset 0 0 8px #091c15}.leaf:after{content:'';position:absolute;left:8%;top:50%;width:85%;height:1px;background:#7a9b77;transform:rotate(-12deg)}.leaf.left{left:35px;top:164px;border-radius:100% 0 100% 0;transform:rotate(24deg)}.leaf.right{right:27px;top:205px;border-radius:0 100% 0 100%;transform:rotate(-22deg)}.bloom{position:absolute;left:40px;top:7px;width:135px;height:115px}.petal3d{position:absolute;left:50%;top:50%;width:74px;height:62px;border-radius:70% 70% 45% 45%;background:radial-gradient(ellipse at 35% 25%,#ed557c 0%,#a70e3c 43%,#4d071e 100%);border:1px solid #c83b62;box-shadow:inset -8px -10px 15px #390419,0 3px 10px #21000d;transform-origin:50% 85%}.p1{transform:translate(-50%,-55%) rotate(0deg)}.p2{transform:translate(-75%,-40%) rotate(-48deg) scale(.88)}.p3{transform:translate(-25%,-40%) rotate(48deg) scale(.88)}.p4{transform:translate(-64%,-14%) rotate(-100deg) scale(.82)}.p5{transform:translate(-36%,-14%) rotate(100deg) scale(.82)}.p6{transform:translate(-50%,-30%) scale(.58);background:radial-gradient(ellipse at 40% 20%,#ff8aa4,#8e0a36 70%)}
+.hint{font:11px system-ui,sans-serif;letter-spacing:.12em;color:#bdaab4;margin:3px 0 18px}.envelope-wrap{margin:0 auto;width:min(100%,350px);perspective:900px}.letter{position:relative;background:linear-gradient(135deg,#fff8e9,#e9dfc9);color:#4a3a35;padding:22px 20px 18px;min-height:120px;box-shadow:0 10px 32px #0009;border:5px double #c9bda7;z-index:2;transition:transform .8s ease;transform-origin:bottom}.letter p{font-size:clamp(14px,3.8vw,17px);line-height:1.6;margin:0}.letter .sign{margin-top:12px;font-style:italic;color:#8c3150}.envelope{height:115px;position:relative;margin-top:-2px;background:repeating-linear-gradient(135deg,#b8b2a1 0 2px,#d5d0c0 2px 4px);border:1px solid #777365;box-shadow:0 14px 32px #0009;overflow:hidden}.envelope:before,.envelope:after{content:'';position:absolute;inset:0}.envelope:before{background:linear-gradient(145deg,transparent 49.5%,#777568 50%,transparent 50.7%),linear-gradient(215deg,transparent 49.5%,#777568 50%,transparent 50.7%);opacity:.7}.seal{position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);font-size:31px;color:#8f183c;text-shadow:0 2px 3px #4d071d}.opened .letter{transform:translateY(-42px)}.actions{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin-top:20px}.actions button{border:1px solid #8d425a;background:#28102a;color:#ffe8ee;padding:10px 15px;border-radius:8px;font:12px system-ui,sans-serif;letter-spacing:.04em;cursor:pointer}.actions button:active{transform:scale(.97)}.footer{position:absolute;bottom:17px;left:0;right:0;text-align:center;color:#7f7180;font:10px system-ui,sans-serif;letter-spacing:.22em}.footer span{color:#b44b6c}
+.clean .hint,.clean .actions{display:none}.clean .footer{opacity:.5}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main id="scene">
+<div id="stars" aria-hidden="true"></div><div id="petals" aria-hidden="true"></div>
+<section class="wrap" aria-label="A rose gift for Aaryan">
+<p class="eyebrow">a little something, just for you</p>
+<h1 class="headline">A rose for Aaryan</h1>
+<div class="rose-area" aria-label="A red rose with green leaves"><div class="rose"><div class="stem"></div><div class="leaf left"></div><div class="leaf right"></div><div class="bloom"><i class="petal3d p1"></i><i class="petal3d p2"></i><i class="petal3d p3"></i><i class="petal3d p4"></i><i class="petal3d p5"></i><i class="petal3d p6"></i></div></div></div>
+<p class="hint">A SMALL ROSE, WITH A NOTE INSIDE</p>
+<div class="envelope-wrap" id="envelopeWrap">
+<article class="letter"><p>If I could give you one thing, I'd let you see yourself through my eyes. Maybe then you'd understand how special you are to me.</p><p class="sign">— with love ♡</p></article>
+<div class="envelope"><span class="seal">♥</span></div>
+</div>
+<div class="actions"><button id="openBtn" type="button">Open / close letter</button><button id="replayBtn" type="button">Replay petals</button><button id="fullBtn" type="button">Full screen</button><button id="cleanBtn" type="button">Hide controls</button></div>
+</section>
+<div class="footer">MADE WITH <span>♥</span> FOR AARYAN</div>
+</main>
+<script>
+const stars=document.getElementById('stars'),petals=document.getElementById('petals');
+for(let i=0;i<85;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.opacity=(.2+Math.random()*.65).toFixed(2);s.style.transform=`scale(${.5+Math.random()*1.5})`;stars.appendChild(s)}
+function makePetals(){petals.innerHTML='';for(let i=0;i<24;i++){const p=document.createElement('i');p.className='petal';p.style.left=Math.random()*100+'%';p.style.animationDuration=(9+Math.random()*13)+'s';p.style.animationDelay=(-Math.random()*18)+'s';p.style.setProperty('--drift',(Math.random()*180-90)+'px');p.style.opacity=(.25+Math.random()*.6).toFixed(2);petals.appendChild(p)}}
+makePetals();
+document.getElementById('openBtn').addEventListener('click',()=>document.getElementById('envelopeWrap').classList.toggle('opened'));
+document.getElementById('replayBtn').addEventListener('click',makePetals);
+document.getElementById('fullBtn').addEventListener('click',()=>{if(!document.fullscreenElement){document.documentElement.requestFullscreen?.()}else{document.exitFullscreen?.()}});
+document.getElementById('cleanBtn').addEventListener('click',()=>document.body.classList.toggle('clean'));
+</script>
+</body>
+</html>
